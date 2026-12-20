@@ -1,0 +1,9 @@
+[package]
+name = "synthgen"
+version.workspace = true
+edition.workspace = true
+license-file = "../../LICENSE.md"
+description = "Командний рядок для генераторів синтетичних даних"
+
+[dependencies]
+synthgen-core = { path = "../synthgen-core" }

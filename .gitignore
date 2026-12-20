@@ -1,0 +1,10 @@
+target/
+*.env
+.env
+*.key
+*.pem
+output/
+real-data/
+*.db
+*.sqlite*
+__pycache__/
