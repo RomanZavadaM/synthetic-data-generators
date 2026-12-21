@@ -1,7 +1,9 @@
 # synthetic-data-generators
 
-Для продовження розробки відкрийте у закритому робочому просторі:
-[START_HERE.md](https://github.com/RomanZavadaM/synthetic-data-strategy/blob/generators-dev/START_HERE.md) (гілка `generators-dev`).
+Для продовження роботи відкрийте головну гілку `main` приватного репозиторію `RomanZavadaM/synthetic-data-strategy`.
+
+1. [START_HERE.md](https://github.com/RomanZavadaM/synthetic-data-strategy/blob/main/START_HERE.md) — порядок роботи.
+2. [HANDOFF_CURRENT.md](https://github.com/RomanZavadaM/synthetic-data-strategy/blob/main/HANDOFF_CURRENT.md) — поточний стан і наступна дія.
 
 Доступ потрібен до репозиторію `RomanZavadaM/synthetic-data-strategy`. Без доступу працюйте лише з публічним кодом за [LICENSE.md](LICENSE.md).
 
